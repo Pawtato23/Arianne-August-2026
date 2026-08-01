@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>For You ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="lock-scroll">
+
+  <!-- 1. IPHONE LOCK SCREEN -->
+  <div id="lock-screen">
+    <div class="iphone-time" id="clock">12:00</div>
+    <div class="iphone-prompt">Hint!! Month mo & Month ko</div>
+    <div class="passcode-dots">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <div class="keypad">
+      <div class="key" onclick="pressKey('1')">1</div>
+      <div class="key" onclick="pressKey('2')">2</div>
+      <div class="key" onclick="pressKey('3')">3</div>
+      <div class="key" onclick="pressKey('4')">4</div>
+      <div class="key" onclick="pressKey('5')">5</div>
+      <div class="key" onclick="pressKey('6')">6</div>
+      <div class="key" onclick="pressKey('7')">7</div>
+      <div class="key" onclick="pressKey('8')">8</div>
+      <div class="key" onclick="pressKey('9')">9</div>
+      <div class="key" style="visibility: hidden;"></div>
+      <div class="key" onclick="pressKey('0')">0</div>
+      <div class="key" onclick="deleteKey()">⌫</div>
+    </div>
+  </div>
+
+  <!-- BACKGROUND ANIMATIONS -->
+  <div class="bg-animation" id="bg-animation"></div>
+  <canvas id="canvas-explosion"></canvas>
+
+  <!-- HERO SECTION WITH 3 CUSTOM INTERACTIVE FLOWERS -->
+  <section id="hero">
+    <div class="flower-stage" id="flowerContainer" onclick="triggerExplosion()">
+      <div class="tap-hint">Tap the GIF! ❤️</div>
+      <div class="flower-gif-container">
+      <div class="tenor-gif-embed" data-postid="9850921449283148510" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+        <a href="https://tenor.com/view/cute-nature-flower-flowers-spring-gif-9850921449283148510">Cute Nature Sticker</a>
+        from <a href="https://tenor.com/search/cute-stickers">Cute Stickers</a>
+      </div>
+      <div class="flower-overlay">Tap me!</div>
+    </div>
+    </div>
+
+    <div class="post-explosion-content" id="heroText">
+      <div class="hero-text">
+        <h1>Happy August 2026</h1>
+        <p>For You ❤️</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCROLL 1: INVERTED PYRAMID GALLERY -->
+  <section id="gallery" class="post-explosion-content">
+    <div class="gallery-container">
+      <div class="pyramid-row">
+        <div class="img-box scroll-reveal">
+          <img src="images/0ae37889-2d11-4fc8-899c-aceab5e666cf.jpg" alt="Memory 1">
+        </div>
+        <div class="img-box scroll-reveal">
+          <img src="images/3847e13f-d364-45cc-9842-f5825ce5fa9d.jpg" alt="Memory 2">
+        </div>
+        <div class="img-box scroll-reveal">
+          <img src="images/IMG_20260719_191959_285.jpg" alt="Memory 3">
+        </div>
+      </div>
+      <div class="pyramid-row">
+        <div class="img-box scroll-reveal">
+          <img src="images/1068_ARRIOLA_ARIANNE_CAMIL_16.jpg" alt="Memory 4">
+        </div>
+        <div class="img-box scroll-reveal">
+          <img src="images/1068_ARRIOLA_ARIANNE_CAMIL_15.jpg" alt="Memory 5">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCROLL 2: LETTER SECTION -->
+  <section id="letter" class="post-explosion-content">
+    <div class="paper-letter scroll-reveal">
+      <h2>Dear Arianne,</h2>
+
+      <div class="letter-content">
+        <p id="typing-text"></p>
+      </div>
+
+      <p class="signature">With all my affection,</p>
+    </div>
+  </section>
+
+  <!-- SCROLL 3: FINAL PAGE -->
+  <section id="final" class="post-explosion-content">
+    <div class="tenor-gif-embed"
+        data-postid="14105320"
+        data-share-method="host"
+        data-aspect-ratio="1.23333"
+        data-width="100%">
+        <a href="https://tenor.com/view/kiss-mochi-cat-gif-14105320">
+            Kiss Mochi Sticker
+        </a>
+        from <a href="https://tenor.com/search/kiss-stickers">Kiss Stickers</a>
+    </div>
+    <div class="final-text scroll-reveal">
+      <h2>I'll always be here for you</h2>
+      <p>from your Expect the Unexpected man</p>
+    </div>
+  </section>
+
+  
+  <script src="main.js"></script>
+  
+</body>
+</html>
